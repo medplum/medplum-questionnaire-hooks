@@ -1,5 +1,5 @@
 
-> medplum-questionnaire-hooks@5.3.0 build
+> medplum-questionnaire-hooks@5.3.1 build
 > tsc -b && vite build
 
 [36mvite v8.4.2 [32mbuilding client environment for production...[36m[39m
@@ -10,4 +10,4 @@ computing gzip size...
 dist/index.html                  0.34 kB │ gzip:   0.24 kB
 dist/assets/index-Kx0mfpls.js  378.38 kB │ gzip: 110.48 kB
 
-[32m✓ built in 1.09s[39m
+[32m✓ built in 900ms[39m
